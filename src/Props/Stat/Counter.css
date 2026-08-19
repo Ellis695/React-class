@@ -1,0 +1,43 @@
+.counter {
+  background-color: gray;
+  width: 300px;
+  margin: 100px auto;
+  border-radius: 10px;
+  padding: 50px;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+}
+
+.dec {
+  background-color: red;
+  padding: 10px;
+  border: 0;
+  color: white;
+}
+
+.incr {
+  background-color: green;
+  padding: 10px;
+  border: 0;
+  color: white;
+}
+
+span {
+  padding: 10px;
+  font-size: 20px;
+}
+
+.reset {
+  background-color: red;
+  color: white;
+  font-size: 20px;
+  border: 0;
+  padding: 10px;
+  gap: 20px;
+}
+
+
+
+
